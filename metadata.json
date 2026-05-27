@@ -1,0 +1,6 @@
+{
+  "name": "Lead Generation and Automated Outreach",
+  "description": "A comprehensive SaaS-style MVP for finding local business leads, simulating website email extraction, and managing personalized email outreach, complete with anti-spam safeguards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
